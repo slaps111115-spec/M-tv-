@@ -54,3 +54,14 @@ http://103.176.90.137/play/live.php?mac=00:1A:79:C1:35:EB&stream=1749221&extensi
 #EXTINF:-1 tvg-logo="https://epg.pw/media/images/epg/2024/06/08/20240608032319157910_40.png",5 Sport 4K (Not 24/7) 
 http://103.176.90.137/play/live.php?mac=00:1A:79:C1:35:EB&stream=1749220&extension=ts
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/MAX_Sport.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",Max Sport 1 HD
+http://77.46.130.252:99/maxsport1
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/MAX_Sport.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",Max Sport 2 HD
+http://77.46.130.252:99/maxsport2
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/MAX_Sport.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",Max Sport 3 HD
+http://77.46.130.252:99/maxsport3
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/MAX_Sport.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",Max Sport 4 HD
+http://77.46.130.252:99/maxsport4
