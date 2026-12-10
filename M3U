@@ -40,7 +40,7 @@ http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
 http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_sport_2_en_hd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/24/2/bein-sports-logo-png_seeklogo-249530.png",beIN S.French 1
-http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_sport_1_fr_hd/tracks-v1/index.fmp4.m3u8
+http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/24/2/bein-sports-logo-png_seeklogo-249530.png",beIN S.French 2
 http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8
