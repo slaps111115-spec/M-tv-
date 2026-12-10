@@ -48,6 +48,18 @@ http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/24/2/bein-sports-logo-png_seeklogo-249530.png",beIN S.French 2
 http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://images4.imgbox.com/19/85/B2lQGUpq_o.png",beIN M. 1 Premiere
+http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://images4.imgbox.com/19/85/B2lQGUpq_o.png",beIN M.2 Action
+http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_movies_hd_2/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-logo="https://images4.imgbox.com/19/85/B2lQGUpq_o.png",beIN M.3 Drama
+http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://images4.imgbox.com/19/85/B2lQGUpq_o.png",beIN M.4 Family
+http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/00/V_sport_ultra_hd.svg/revision/latest/scale-to-width-down/300?cb=20210808125251",V Sport UHD (Not 24/7) 
 http://103.176.90.137/play/live.php?mac=00:1A:79:C1:35:EB&stream=1749221&extension=ts
 
