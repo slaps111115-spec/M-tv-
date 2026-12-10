@@ -47,3 +47,10 @@ http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/24/2/bein-sports-logo-png_seeklogo-249530.png",beIN S.French 2
 http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/00/V_sport_ultra_hd.svg/revision/latest/scale-to-width-down/300?cb=20210808125251",V Sport UHD (Not 24/7) 
+http://103.176.90.137/play/live.php?mac=00:1A:79:C1:35:EB&stream=1749221&extension=ts
+
+#EXTINF:-1 tvg-logo="https://epg.pw/media/images/epg/2024/06/08/20240608032319157910_40.png",5 Sport 4K (Not 24/7) 
+http://103.176.90.137/play/live.php?mac=00:1A:79:C1:35:EB&stream=1749220&extension=ts
+
