@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/5/52/BeIN_4K_logo.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",beIN.4K (offline) 
+https://test-streams.mux.dev/pts_shift/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/24/2/bein-sports-logo-png_seeklogo-249530.png",beIN S.News
 http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_sports_news/index.m3u8
 
